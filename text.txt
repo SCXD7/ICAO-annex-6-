@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>OPS – ICAO Annex 6 (Interactive MCQ)</title>
+
+<style>
+    body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; }
+    .question { margin-bottom: 30px; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+    .option {
+        display: block;
+        padding: 10px 14px;
+        margin: 8px 0;
+        border: 1px solid #888;
+        border-radius: 6px;
+        cursor: pointer;
+        user-select: none;
+    }
+    .option.correct { background: #c8f7c5; border-color: #3a8f3a; }
+    .option.wrong { background: #f7c5c5; border-color: #8f3a3a; }
+    .feedback { margin-top: 10px; font-weight: bold; }
+</style>
+
+</head>
+<body>
+
+<h1>OPS – ICAO Annex 6 Practice Exam</h1>
+<p>Tap an option to check your answer.</p>
+
+
+<!-- ========================= -->
+<!-- Q1 -->
+<!-- ========================= -->
+<div class="question" data-correct="D">
+    <strong>Q1 — ICAO ANNEX 6 – LIGHTS / RIGHT OF WAY</strong><br>
+    An observer in the cockpit sees an aeroplane closing from the forward left (on a converging course from left to right). What colour is the first light seen at night?
+    
+    <div class="option" data-choice="A">A) Steady white.</div>
+    <div class="option" data-choice="B">B) Flashing white.</div>
+    <div class="option" data-choice="C">C) Steady green.</div>
+    <div class="option" data-choice="D">D) Steady red.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q2 -->
+<!-- ========================= -->
+<div class="question" data-correct="B">
+    <strong>Q2 — ICAO ANNEX 6 – LIGHTS / RIGHT OF WAY</strong><br>
+    During a night flight, an observer in the cockpit seeing an aircraft coming from front right on an approximate opposite parallel track will first see the:
+    
+    <div class="option" data-choice="A">A) steady red light.</div>
+    <div class="option" data-choice="B">B) steady green light.</div>
+    <div class="option" data-choice="C">C) red and white flashing lights.</div>
+    <div class="option" data-choice="D">D) steady white light.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q3 -->
+<!-- ========================= -->
+<div class="question" data-correct="D">
+    <strong>Q3 — ICAO ANNEX 6 – ALTERNATES</strong><br>
+    With reference to ICAO Annex 6, a departure aerodrome can also be used as a:
+    
+    <div class="option" data-choice="A">A) take-off diversion only.</div>
+    <div class="option" data-choice="B">B) en-route and destination diversion.</div>
+    <div class="option" data-choice="C">C) backup diversion.</div>
+    <div class="option" data-choice="D">D) take-off and en route diversion.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q4 -->
+<!-- ========================= -->
+<div class="question" data-correct="C">
+    <strong>Q4 — ICAO ANNEX 6 – COMMANDER OBLIGATIONS</strong><br>
+    If the commander of an aircraft violates any local rule, regulation or procedure, he is to report the matter:
+    
+    <div class="option" data-choice="A">A) to the local Authority within ten days.</div>
+    <div class="option" data-choice="B">B) to the Authority of the State of the operator within 14 days.</div>
+    <div class="option" data-choice="C">C) to the Authority of the State of the operator without delay.</div>
+    <div class="option" data-choice="D">D) to the local Authority without delay.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q5 -->
+<!-- ========================= -->
+<div class="question" data-correct="B">
+    <strong>Q5 — ICAO ANNEX 6 – DEFINITIONS</strong><br>
+    ICAO Annex 6 defines “flight time” for aeroplanes as:
+    
+    <div class="option" data-choice="A">A) time to consult MEL.</div>
+    <div class="option" data-choice="B">B) the total time from the moment an aeroplane first moves for the purpose of taking off until the moment it finally comes to rest at the end of the flight.</div>
+    <div class="option" data-choice="C">C) crew duty time.</div>
+    <div class="option" data-choice="D">D) chocks off, chocks on.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q6 -->
+<!-- ========================= -->
+<div class="question" data-correct="C">
+    <strong>Q6 — ICAO ANNEX 6 – LIGHTS / RIGHT OF WAY</strong><br>
+    Regarding an observer in the cockpit seeing an aeroplane coming from the forward right (on a converging track), what colour is the first light seen at night?
+    
+    <div class="option" data-choice="A">A) Steady white.</div>
+    <div class="option" data-choice="B">B) Steady red.</div>
+    <div class="option" data-choice="C">C) Steady green.</div>
+    <div class="option" data-choice="D">D) Flashing white.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q7 -->
+<!-- ========================= -->
+<div class="question" data-correct="B">
+    <strong>Q7 — ICAO ANNEX 6 – NAVIGATION LIGHTS</strong><br>
+    The coverage angle of the regulatory white position lights, continuously lit in flight and located at the rear of the aircraft, is:
+    
+    <div class="option" data-choice="A">A) 110°.</div>
+    <div class="option" data-choice="B">B) 140°.</div>
+    <div class="option" data-choice="C">C) 70°.</div>
+    <div class="option" data-choice="D">D) 220°.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q8 -->
+<!-- ========================= -->
+<div class="question" data-correct="B">
+    <strong>Q8 — ICAO ANNEX 6 – LANDING DISTANCE (TURBO-JET)</strong><br>
+    For turbo-jet aircraft, in the flight preparation stage, the landing distance at the planned destination aerodrome shall be less than the available landing distance multiplied by a factor of:
+    
+    <div class="option" data-choice="A">A) 0.5</div>
+    <div class="option" data-choice="B">B) 0.6</div>
+    <div class="option" data-choice="C">C) 0.8</div>
+    <div class="option" data-choice="D">D) 0.7</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q9 -->
+<!-- ========================= -->
+<div class="question" data-correct="B">
+    <strong>Q9 — ICAO ANNEX 6 – TAKE-OFF ALTERNATE (TWIN)</strong><br>
+    For twin-engined aircraft, the take-off alternate shall be located at a distance that:
+    
+    <div class="option" data-choice="A">A) does not exceed 2 hours all-engines-operating.</div>
+    <div class="option" data-choice="B">B) does not exceed 1 hour at cruising speed with only one engine operative.</div>
+    <div class="option" data-choice="C">C) does not exceed 1 hour at cruising speed all engines operating.</div>
+    <div class="option" data-choice="D">D) does not exceed 2 hours at cruising speed with only one engine operative.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q10 -->
+<!-- ========================= -->
+<div class="question" data-correct="D">
+    <strong>Q10 — ICAO ANNEX 6 – LIGHTS / RIGHT OF WAY</strong><br>
+    During a night flight, an observer in the cockpit seeing an aircraft coming from front left on an approximate opposite parallel track will first see the:
+    
+    <div class="option" data-choice="A">A) green steady light.</div>
+    <div class="option" data-choice="B">B) white steady light.</div>
+    <div class="option" data-choice="C">C) green and white flashing light.</div>
+    <div class="option" data-choice="D">D) red steady light.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q11 -->
+<!-- ========================= -->
+<div class="question" data-correct="B">
+    <strong>Q11 — ICAO ANNEX 6 – DEFINITIONS</strong><br>
+    ICAO Annex 6 defines “flight time” for aeroplanes as:
+    
+    <div class="option" data-choice="A">A) first take-off until landing.</div>
+    <div class="option" data-choice="B">B) first movement for take-off until final stop at end of flight.</div>
+    <div class="option" data-choice="C">C) time on runway only.</div>
+    <div class="option" data-choice="D">D) door-closed to door-open.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q12 -->
+<!-- ========================= -->
+<div class="question" data-correct="B">
+    <strong>Q12 — ICAO ANNEX 6 – NAVIGATION LIGHTS</strong><br>
+    The regulatory green navigation light located on the starboard wing tip has a coverage angle of:
+    
+    <div class="option" data-choice="A">A) 70°</div>
+    <div class="option" data-choice="B">B) 110°</div>
+    <div class="option" data-choice="C">C) 140°</div>
+    <div class="option" data-choice="D">D) 220°</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q13 -->
+<!-- ========================= -->
+<div class="question" data-correct="D">
+    <strong>Q13 — ICAO ANNEX 6 – NAVIGATION LIGHTS</strong><br>
+    The coverage angle of the red navigation / position light is:
+    
+    <div class="option" data-choice="A">A) 70°</div>
+    <div class="option" data-choice="B">B) 140°</div>
+    <div class="option" data-choice="C">C) 220°</div>
+    <div class="option" data-choice="D">D) 110°</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q14 -->
+<!-- ========================= -->
+<div class="question" data-correct="A">
+    <strong>Q14 — ICAO ANNEX 6 – LANDING DISTANCE (TURBO-PROP ALTERNATE)</strong><br>
+    For a turbo-prop aeroplane, the landing distance at an alternate aerodrome shall be less than the available landing distance multiplied by a factor of:
+    
+    <div class="option" data-choice="A">A) 0.8</div>
+    <div class="option" data-choice="B">B) 0.7</div>
+    <div class="option" data-choice="C">C) 0.6</div>
+    <div class="option" data-choice="D">D) 0.5</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- Q15 -->
+<!-- ========================= -->
+<div class="question" data-correct="D">
+    <strong>Q15 — ICAO ANNEX 6 – APPLICABILITY</strong><br>
+    ICAO Annex 6 Part I is applicable to:
+    
+    <div class="option" data-choice="A">A) International Commercial Air Transport – Helicopters.</div>
+    <div class="option" data-choice="B">B) International Operations – Aeroplanes & Helicopters.</div>
+    <div class="option" data-choice="C">C) International General Aviation – Aeroplanes.</div>
+    <div class="option" data-choice="D">D) International Commercial Air Transport – Aeroplanes.</div>
+
+    <div class="feedback"></div>
+</div>
+
+
+<!-- ========================= -->
+<!-- JS LOGIC -->
+<!-- ========================= -->
+<script>
+document.querySelectorAll('.question').forEach(q => {
+    const correct = q.getAttribute('data-correct');
+    const options = q.querySelectorAll('.option');
+    const feedback = q.querySelector('.feedback');
+
+    options.forEach(opt => {
+        opt.addEventListener('click', () => {
+            // reset styles
+            options.forEach(o => o.classList.remove('correct','wrong'));
+
+            const userChoice = opt.getAttribute('data-choice');
+
+            if (userChoice === correct) {
+                opt.classList.add('correct');
+                feedback.textContent = "Correct!";
+            } else {
+                opt.classList.add('wrong');
+                feedback.textContent = "Wrong! Correct answer: " + correct + ")";
+            }
+        });
+    });
+});
+</script>
+
+</body>
+</html>
